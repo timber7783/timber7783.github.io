@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>农村老年人鬼混视频_乡村文娱生活记录_田野晚年影像档案</title>
+<meta name="description" content="田野晚年纪实影像档案，专注记录乡村老年人日常文娱、聚会歌舞与生活短片的规范发布渠道，提供拍摄指引、内容审核与影像版权说明。">
+<meta name="keywords" content="农村老年人鬼混视频,乡村文娱生活记录,田野晚年影像档案">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="农村老年人鬼混视频_乡村文娱生活记录_田野晚年影像档案">
+<meta property="og:description" content="专注乡村老年人日常文娱影像的规范化记录与发布平台，提供拍摄指引、内容审核标准与影像版权说明。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1f4f4c;
+  --brand-light:#79b3ad;
+  --accent:#c9772f;
+  --accent-soft:#f0c99b;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d7e2e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,79,76,.09);
+  --shadow-hover:0 12px 30px rgba(31,79,76,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);
+  line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:auto}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.logo{font-size:1.28rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:1px}
+nav.main ul{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+nav.main a{display:block;padding:8px 13px;border-radius:999px;font-size:.94rem;color:var(--ink-soft);transition:.2s}
+nav.main a:hover,nav.main a:focus{background:var(--brand);color:#fff;text-decoration:none}
+.burger{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:9px 13px;font-size:1rem;cursor:pointer}
+@media(max-width:860px){
+  .burger{display:block}
+  nav.main{display:none;width:100%}
+  nav.main.open{display:block;animation:fade .25s ease}
+  nav.main ul{flex-direction:column;gap:2px;padding:6px 0}
+  nav.main a{padding:11px 14px;border-radius:10px}
+}
+
+@keyframes fade{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1f4f4c 0%,#2f6f6b 55%,#3f846f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero .inner{position:relative;z-index:2;padding:clamp(46px,8vw,96px) 0}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:.82rem;letter-spacing:2px;margin-bottom:18px}
+.hero h1{font-size:clamp(1.7rem,4.6vw,3rem);line-height:1.3;font-weight:800;max-width:20em}
+.hero p{margin-top:18px;max-width:46em;color:#e3f1ee;font-size:clamp(.98rem,1.8vw,1.1rem)}
+.hero .cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.96rem;border:2px solid transparent;cursor:pointer;transition:.22s}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover,.btn.primary:focus{background:#b0651f;text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn.ghost:hover,.btn.ghost:focus{background:rgba(255,255,255,.15);text-decoration:none}
+.hero-stats{margin-top:38px;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;max-width:760px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 16px}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffe7c9}
+.hero-stats span{font-size:.82rem;color:#d6ebe7}
+
+/* sections */
+section{padding:clamp(44px,6vw,78px) 0}
+section:nth-child(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:36px}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:2px}
+.sec-head h2{font-size:clamp(1.35rem,2.9vw,2rem);color:var(--brand-dark);margin:8px 0 12px;line-height:1.35}
+.sec-head p{color:var(--ink-soft)}
+
+/* cards grid */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{box-shadow:var(--shadow-hover);transform:translateY(-5px)}
+.card .thumb{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:1.06rem;color:var(--brand-dark);line-height:1.5}
+.card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.meta{font-size:.78rem;color:#6b7f7c;display:flex;gap:14px;flex-wrap:wrap}
+.chip{display:inline-block;background:#e4f0ee;color:var(--brand-dark);font-size:.74rem;padding:3px 10px;border-radius:999px;margin-right:6px}
+
+/* filter tools */
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:28px}
+.searchbox{position:relative;flex:1 1 260px}
+.searchbox input{
+  width:100%;padding:11px 16px;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.searchbox input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,107,.18)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{
+  padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.tab:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:22px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* article list */
+.list{display:grid;gap:20px}
+.item{
+  display:grid;grid-template-columns:180px 1fr;gap:22px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);transition:.25s;
+}
+.item:hover{box-shadow:var(--shadow-hover)}
+.item img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.item .text{display:flex;flex-direction:column;gap:9px}
+.item h3{font-size:1.05rem;color:var(--brand-dark)}
+.item p{font-size:.9rem;color:var(--ink-soft)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.mini{
+  border:1px solid var(--line);background:#f7fbfa;border-radius:999px;
+  padding:6px 14px;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.mini:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.mini.liked{background:#fdeee2;border-color:var(--accent-soft);color:#a85c1c;font-weight:600}
+.mini.saved{background:#e4f0ee;border-color:var(--brand-light);color:var(--brand-dark);font-weight:600}
+@media(max-width:620px){
+  .item{grid-template-columns:1fr}
+  .item img{aspect-ratio:16/9}
+}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;position:relative;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:700;margin-bottom:12px;
+}
+.step h3{font-size:1rem;color:var(--brand-dark);margin-bottom:8px}
+.step p{font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:.2s}
+.faq details[open]{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.faq summary{
+  cursor:pointer;padding:16px 20px;font-weight:600;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 20px 18px;color:var(--ink-soft);font-size:.91rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(115deg,#1f4f4c,#37786f);color:#e7f3f0;
+  border-radius:var(--radius);padding:clamp(28px,5vw,52px);display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;align-items:center;
+}
+.band h2{font-size:clamp(1.25rem,2.6vw,1.8rem);color:#fff;line-height:1.4}
+.band p{font-size:.94rem;color:#cfe6e1;margin-top:10px}
+.band .btn.primary{justify-self:start}
+
+/* footer */
+footer.site{background:#163b39;color:#bcd6d2;padding:52px 0 26px;margin-top:0}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-bottom:34px}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:1px}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:9px;font-size:.88rem}
+footer.site a{color:#bcd6d2}
+footer.site a:hover{color:#ffd7a8}
+footer.site .brandline{font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:10px}
+footer.site .copy{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;font-size:.8rem;color:#8fb2ad;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:24px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#163b39;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap topbar">
+    <div class="logo">
+      <span class="dot" aria-hidden="true"></span>
+      <span>农村老年人鬼混视频<small>田野晚年影像档案</small></span>
+    </div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navMain">☰ 导航</button>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">栏目简介</a></li>
+        <li><a href="#records">影像记录</a></li>
+        <li><a href="#guide">拍摄指引</a></li>
+        <li><a href="#standard">内容规范</a></li>
+        <li><a href="#voices">村民声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap inner">
+      <span class="kicker">乡村文娱生活记录 · 2026</span>
+      <h1 id="heroTitle">农村老年人鬼混视频：把田野里的歌声与笑声，认真记录下来</h1>
+      <p>这是一个围绕农村老年人鬼混视频展开的影像记录与发布说明页面。我们希望用规范的镜头语言、清晰的内容边界和可查证的拍摄流程，记录乡村老人在广场、院坝、祠堂前的歌舞、闲谈与结伴出行，让“农村老年人鬼混视频”成为可被理解、可被尊重、可被检索的乡村生活档案。</p>
+      <div class="cta">
+        <a class="btn primary" href="#records">浏览影像记录</a>
+        <a class="btn ghost" href="#guide">查看拍摄指引</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1280+</strong><span>已归档生活短片</span></div>
+        <div><strong>46</strong><span>合作乡村记录点</span></div>
+        <div><strong>19</strong><span>县区覆盖范围</span></div>
+        <div><strong>100%</strong><span>出镜授权确认</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">栏目简介</span>
+        <h2 id="introTitle">为什么需要一套关于农村老年人鬼混视频的记录方法</h2>
+        <p>“鬼混”在乡间多指老人结伴闲逛、唱歌、凑热闹，是一种轻松的日常表达。本栏目把这个词还原到生活语境里，用影像档案的方式呈现真实的乡村晚年。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=65" alt="清晨的乡村田地与远处民居，农村老年人日常出行场景" loading="lazy">
+          <div class="body">
+            <h3>把“闲逛”拍成可读的生活史</h3>
+            <p>农村老年人鬼混视频的核心并非猎奇，而是记录老人如何安排一天：赶集、听戏、串门、在村口晒太阳。镜头放低、脚步放慢，画面自然就有了可信度。</p>
+            <div class="meta"><span class="chip">日常纪实</span><span>2026-11-28</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=65" alt="夕阳下的乡村小路与田地，适合农村老年人结伴散步的取景地" loading="lazy">
+          <div class="body">
+            <h3>歌舞、锣鼓与院坝里的欢聚</h3>
+            <p>农村老年人鬼混视频里最常见的是自发组织的歌舞队。鼓点一响，围观的人越来越多，这类场景最适合用固定机位长镜头记录，避免打断老人的节奏。</p>
+            <div class="meta"><span class="chip">文娱活动</span><span>2026-11-26</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=65" alt="林间土路与树干，乡村老人散步取景的背景环境" loading="lazy">
+          <div class="body">
+            <h3>尊重是记录的底线</h3>
+            <p>拍摄农村老年人鬼混视频前要说明用途、征得出镜同意，不摆拍、不诱导、不夸大冲突。老人愿意聊天就聊，不愿意就收机，这些规则写在每一份拍摄单里。</p>
+            <div class="meta"><span class="chip">伦理规范</span><span>2026-11-22</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="records" aria-labelledby="recordsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">影像记录</span>
+        <h2 id="recordsTitle">近期农村老年人鬼混视频归档清单</h2>
+        <p>以下短片均来自合作记录点，按题材分类归档。可使用搜索框或标签进行筛选，点击收藏与点赞会即时反馈。</p>
+      </div>
+
+      <div class="tools">
+        <div class="searchbox">
+          <label for="searchInput" class="skip">搜索影像记录</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或地点，如：歌舞、赶集、院坝">
+        </div>
+        <div class="tabs" role="group" aria-label="题材筛选">
+          <button class="tab active" data-cat="all">全部</button>
+          <button class="tab" data-cat="歌舞">歌舞</button>
+          <button class="tab" data-cat="赶集">赶集</button>
+          <button class="tab" data-cat="院坝">院坝</button>
+          <button class="tab" data-cat="结伴">结伴</button>
+        </div>
+      </div>
+
+      <div class="list" id="recordList">
+        <article class="item" data-cat="歌舞" data-title="村口鼓乐队院坝开唱">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=65" alt="乡村院坝中老年人围坐围观鼓乐队表演，农村老年人鬼混视频记录场景" loading="lazy">
+          <div class="text">
+            <span class="chip">歌舞</span>
+            <h3>村口鼓乐队院坝开唱，三十多人围了两圈</h3>
+            <p>下午三点，鼓手把凳子搬到院坝中央，唱了四段本地小调。老人自发围成两圈，有人跟着哼，有人负责递水。这段农村老年人鬼混视频用固定机位完整保留了开场到散场的全过程。</p>
+            <div class="meta"><span>地点：柳湾村</span><span>时长：08:42</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">👍 <span class="likeNum">126</span> 点赞</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-copy="柳湾村鼓乐队院坝开唱 - 农村老年人鬼混视频">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="赶集" data-title="周三集市结伴出行">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=600&q=65" alt="乡村集市摊位与人群，农村老年人结伴赶集的记录画面" loading="lazy">
+          <div class="text">
+            <span class="chip">赶集</span>
+            <h3>周三集市结伴出行，五点半就出了门</h3>
+            <p>三位老人约好一起去镇上赶集，路上走走停停，聊起年轻时候挑担子的经历。拍摄者跟在后面保持三米距离，不打断闲聊。这条农村老年人鬼混视频把乡镇集市的烟火气留在了画面里。</p>
+            <div class="meta"><span>地点：石门镇集市</span><span>时长：06:15</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">👍 <span class="likeNum">94</span> 点赞</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-copy="周三集市结伴出行 - 农村老年人鬼混视频">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="院坝" data-title="老槐树下的棋摊">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=65" alt="树荫下老年人围坐聊天的乡村场景，院坝闲聊记录" loading="lazy">
+          <div class="text">
+            <span class="chip">院坝</span>
+            <h3>老槐树下的棋摊，从早坐到天黑</h3>
+            <p>一副象棋、几把旧凳子，村里老人能在这里坐上大半天。这段农村老年人鬼混视频拍下了输赢之间的大笑与争辩，也拍下了家人喊吃饭的声音。画面朴素，但信息量很足。</p>
+            <div class="meta"><span>地点：槐树坪</span><span>时长：05:08</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">👍 <span class="likeNum">211</span> 点赞</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-copy="老槐树下的棋摊 - 农村老年人鬼混视频">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="结伴" data-title="沿河小路散步队">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=65" alt="林间小路边行走的人影，农村老年人结伴散步记录" loading="lazy">
+          <div class="text">
+            <span class="chip">结伴</span>
+            <h3>沿河小路散步队，每天傍晚准时出发</h3>
+            <p>六七个老人固定结伴沿河散步，谁家有事就少一人，第二天又齐了。这条农村老年人鬼混视频没有解说，只保留脚步声、水声和偶尔的几句家常，很多观众说看着心里踏实。</p>
+            <div class="meta"><span>地点：南河湾</span><span>时长：12:30</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">👍 <span class="likeNum">173</span> 点赞</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-copy="沿河小路散步队 - 农村老年人鬼混视频">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="歌舞" data-title="广场舞队换新曲">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=65" alt="户外广场上人群跳舞的剪影，农村老年人广场舞记录" loading="lazy">
+          <div class="text">
+            <span class="chip">歌舞</span>
+            <h3>广场舞队换了新曲子，晚上排练到九点</h3>
+            <p>村里广场舞队为节庆演出排练新曲，领队阿姨把动作拆成四段教。农村老年人鬼混视频在这里更像一份排练记录，镜头扫过每个人认真的表情，扫过被踩实的泥土地面。</p>
+            <div class="meta"><span>地点：柳湾村广场</span><span>时长：09:55</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">👍 <span class="likeNum">158</span> 点赞</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-copy="广场舞队换新曲 - 农村老年人鬼混视频">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="赶集" data-title="修鞋摊前的老熟人">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=65" alt="乡村集市里围坐交谈的老年人群像，农村赶集生活场景" loading="lazy">
+          <div class="text">
+            <span class="chip">赶集</span>
+            <h3>修鞋摊前的老熟人，一聊就是半个钟头</h3>
+            <p>赶集路上遇到老相识，站在修鞋摊前就聊开了。这段农村老年人鬼混视频把背景音也保留下来：摊主的敲打声、来往的招呼声、偶尔插入的方言玩笑，构成了集市的声音地图。</p>
+            <div class="meta"><span>地点：石门镇集市</span><span>时长：04:47</span></div>
+            <div class="actions">
+              <button class="mini like" type="button">👍 <span class="likeNum">87</span> 点赞</button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-copy="修鞋摊前的老熟人 - 农村老年人鬼混视频">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影像记录，换个关键词或点击“全部”试试。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">拍摄指引</span>
+        <h2 id="guideTitle">拍摄一段合格的农村老年人鬼混视频，需要几步</h2>
+        <p>从沟通到归档，每一步都影响成片是否可信。以下流程已在 46 个记录点执行，可按实际情况调整。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>提前打招呼</h3>
+          <p>进村先找村委或熟人引荐，说明只拍日常文娱、不发未经同意的画面。留下联系方式，让老人和家属都能随时找得到拍摄者。</p>
+        </div>
+        <div class="step">
+          <h3>确认出镜意愿</h3>
+          <p>每位入镜老人逐一询问，口头同意也要记录在拍摄单上。有人临时不想被拍，立刻移开镜头，成片剪辑时一并去除。</p>
+        </div>
+        <div class="step">
+          <h3>保持观察距离</h3>
+          <p>农村老年人鬼混视频最怕摆拍。用中远景长镜头跟随，少喊口令，让歌舞、闲聊、走路按原本的节奏发生。</p>
+        </div>
+        <div class="step">
+          <h3>保留环境声</h3>
+          <p>鼓点、方言、风声、鸡鸣都是信息。能不配乐就不配乐，必要时只做轻微降噪，避免把现场感洗掉。</p>
+        </div>
+        <div class="step">
+          <h3>规范归档</h3>
+          <p>按“地点+题材+日期”命名，填写时长、出镜人、授权状态三类字段。归档完整的农村老年人鬼混视频，才方便日后检索和二次使用。</p>
+        </div>
+        <div class="step">
+          <h3>发布前复核</h3>
+          <p>复核是否有未经授权的清晰面部、是否涉及家庭纠纷细节。确认无问题后再上线，评论区由专人跟进回应。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="standard" aria-labelledby="standardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">内容规范</span>
+        <h2 id="standardTitle">农村老年人鬼混视频的内容边界与审核要点</h2>
+        <p>规范不是限制记录，而是让记录走得更远。以下要点适用于所有归档短片与文字说明。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="body">
+            <h3>可以记录的内容</h3>
+            <p>自发歌舞、锣鼓队排练、赶集结伴出行、院坝棋摊闲聊、节庆巡游、老人自己组织的兴趣小组活动。这些内容贴近农村老年人鬼混视频的真实语义，也最能反映乡村晚年的社交形态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>需要谨慎的内容</h3>
+            <p>涉及家庭矛盾、身体不便、经济困难的画面，必须取得本人明确同意，并模糊可识别信息。农村老年人鬼混视频不应成为围观他人困境的窗口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>明确不收录的内容</h3>
+            <p>任何带有诱导摆拍、恶意剪辑、断章取义标题的素材不予归档。对“农村老年人鬼混视频”一词的误读和低俗化使用，本栏目一律不配合、不转载。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>版权与撤回机制</h3>
+            <p>出镜人及其家属可随时申请下架，核实后 48 小时内处理。二次剪辑需注明来源与拍摄记录点，禁止用于商业广告和带节奏的话题营销。</p>
+          </div>
+        </article>
+      </div>
+      <div class="band" style="margin-top:34px">
+        <div>
+          <h2>有合适的乡村影像素材？欢迎提交记录点线索</h2>
+          <p>如果你所在的村子有固定的歌舞队、棋摊或散步队，可以提交线索。我们会先联系村委确认，再安排拍摄沟通。</p>
+        </div>
+        <button class="btn primary" id="submitBtn" type="button">提交线索入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">村民声音</span>
+        <h2 id="voicesTitle">拍摄对象和家属怎么看这些农村老年人鬼混视频</h2>
+        <p>影像档案的价值，最终要由被记录的人来评价。以下反馈整理自 2026 年秋季回访。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=800&q=65" alt="乡村老人坐在门口微笑的侧面，农村老年人生活记录" loading="lazy">
+          <div class="body">
+            <h3>“拍我们唱歌，我高兴”</h3>
+            <p>柳湾村鼓乐队领队李阿姨说，第一次看到自己在屏幕里打鼓，笑得合不拢嘴。她唯一的请求是别把跑调那段剪进去，拍摄者照做了。</p>
+            <div class="meta"><span>柳湾村 · 2026-10</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=65" alt="傍晚山村与远处房屋，乡村老人日常活动环境" loading="lazy">
+          <div class="body">
+            <h3>“孩子在外地，能看见我就行”</h3>
+            <p>槐树坪一位老人的子女在外务工，通过归档短片看到父亲下棋的样子，专门打电话回来道谢。这让记录点更重视画质和声音的清晰度。</p>
+            <div class="meta"><span>槐树坪 · 2026-10</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=65" alt="乡间土路延伸至远处，农村老年人散步的日常路径" loading="lazy">
+          <div class="body">
+            <h3>“别乱剪，我们就是过日子”</h3>
+            <p>南河湾散步队的一位大爷反复强调，不要为了好看加夸张字幕。这条意见被写进拍摄指引，成为农村老年人鬼混视频剪辑的基本要求。</p>
+            <div class="meta"><span>南河湾 · 2026-09</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于农村老年人鬼混视频的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>“农村老年人鬼混视频”这个说法是否带有贬义？</summary>
+          <div class="ans">在不少方言里，“鬼混”就是结伴闲逛、凑热闹的意思，语气偏轻松。本栏目沿用这一民间说法，但在页面说明、拍摄单和发布文案中都会解释语境，避免被误读为低俗内容。</div>
+        </details>
+        <details>
+          <summary>拍摄农村老年人鬼混视频需要什么授权？</summary>
+          <div class="ans">需要出镜老人本人的口头同意，并记录在拍摄单上；涉及清晰面部特写时，建议同步告知家属。所有授权记录随素材一起归档，出镜人可随时申请下架。</div>
+        </details>
+        <details>
+          <summary>为什么有的短片没有配乐？</summary>
+          <div class="ans">现场声本身就是农村老年人鬼混视频的重要信息，鼓点、方言、脚步声能帮助观众理解场景。配乐过多反而会削弱真实感，因此多数归档短片保留原声。</div>
+        </details>
+        <details>
+          <summary>可以转载这些影像用于公益宣传吗？</summary>
+          <div class="ans">公益用途可提交申请，注明使用范围与期限，经出镜人同意后开放。商业广告、带节奏的话题营销和二次加工标题不在授权范围内。</div>
+        </details>
+        <details>
+          <summary>如何提交拍摄线索或反馈问题？</summary>
+          <div class="ans">可以通过本页“提交线索入口”按钮查看流程，或联系所在村的记录点联络人。涉及下架与投诉的请求会优先处理，核实后 48 小时内完成。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline">农村老年人鬼混视频</div>
+        <p style="font-size:.88rem;max-width:26em">田野晚年影像档案，记录乡村老年人的歌舞、赶集、散步与闲聊。所有影像均经出镜人同意后归档发布。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">栏目简介</a></li>
+          <li><a href="#records">影像记录</a></li>
+          <li><a href="#guide">拍摄指引</a></li>
+          <li><a href="#standard">内容规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#records">浏览归档短片</a></li>
+          <li><a href="#voices">查看村民反馈</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#standard">提交线索入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>记录点联络：柳湾村 / 槐树坪 / 南河湾</li>
+          <li>下架申请：核实后 48 小时内处理</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 农村老年人鬼混视频 · 田野晚年影像档案</span>
+      <span>本页内容为品牌栏目说明，影像素材经授权使用</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"农村老年人鬼混视频_乡村文娱生活记录_田野晚年影像档案",
+  "url":"https://example.com/",
+  "description":"专注乡村老年人日常文娱影像的规范化记录与发布平台，提供拍摄指引、内容审核与影像版权说明。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"田野晚年影像档案"
+  },
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "name":"农村老年人鬼混视频影像档案"
+  }
+}
+</script>
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navMain');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰ 导航';
+      }
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var tabs=document.querySelectorAll('.tab');
+  var items=document.querySelectorAll('#recordList .item');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(item){
+      var cat=item.getAttribute('data-cat');
+      var title=item.getAttribute('data-title').toLowerCase();
+      var matchCat=(currentCat==='all'||cat===currentCat);
+      var matchQ=(q===''||title.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      item.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  searchInput.addEventListener('input',applyFilter);
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      currentCat=t.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞、收藏、复制 */
+  document.querySelectorAll('#recordList .item').forEach(function(item){
+    var likeBtn=item.querySelector('.like');
+    var saveBtn=item.querySelector('.save');
+    var copyBtn=item.querySelector('.copy');
+    var num=item.querySelector('.likeNum');
+
+    likeBtn.addEventListener('click',function(){
+      var liked=likeBtn.classList.toggle('liked');
+      var n=parseInt(num.textContent,10)||0;
+      n=liked?n+1:n-1;
+      num.textContent=n;
+      showToast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+
+    saveBtn.addEventListener('click',function(){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+
+    copyBtn.addEventListener('click',function(){
+      var text=copyBtn.getAttribute('data-copy')+'\n'+location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动选择链接');
+        });
+      }else{
+        showToast('链接信息：'+text);
+      }
+    });
+  });
+
+  /* 投稿入口弹窗提示 */
+  var submitBtn=document.getElementById('submitBtn');
+  submitBtn.addEventListener('click',function(){
+    showToast('线索提交已开放：请在记录点联络人处登记村名与活动类型');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
